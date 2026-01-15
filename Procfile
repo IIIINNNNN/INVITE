@@ -1,1 +1,1 @@
-dljs
+web: python main.py
